@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:48:33.888Z",
+  "updatedAt": "2026-12-01T23:51:00.657Z",
   "source": "open.er-api.com + Yahoo Finance",
   "indices": [
     {
@@ -21,25 +21,25 @@
     {
       "name": "S&P 500",
       "symbol": "SPX",
-      "value": 7344.73,
-      "change": 0,
-      "changePercent": 0,
+      "value": 7404.2,
+      "change": 59.47,
+      "changePercent": 0.81,
       "currency": "USD"
     },
     {
       "name": "NASDAQ",
       "symbol": "IXIC",
-      "value": 24479.21,
-      "change": 0,
-      "changePercent": 0,
+      "value": 24800.05,
+      "change": 320.839,
+      "changePercent": 1.31,
       "currency": "USD"
     },
     {
       "name": "FTSE 100",
       "symbol": "UKX",
-      "value": 10695.16,
-      "change": -3.65,
-      "changePercent": -0.03,
+      "value": 10785.39,
+      "change": 90.23,
+      "changePercent": 0.84,
       "currency": "GBP"
     }
   ],
@@ -47,43 +47,43 @@
     {
       "pair": "USD/ZAR",
       "rate": 17.3864,
-      "change": 0.0194,
-      "changePercent": 0.11
+      "change": 0,
+      "changePercent": 0
     },
     {
       "pair": "EUR/ZAR",
       "rate": 18.934,
-      "change": -0.0605,
-      "changePercent": -0.32
+      "change": 0,
+      "changePercent": 0
     },
     {
       "pair": "GBP/ZAR",
       "rate": 22.6773,
-      "change": -0.0709,
-      "changePercent": -0.31
+      "change": 0,
+      "changePercent": 0
     }
   ],
   "commodities": [
     {
       "name": "Gold",
       "symbol": "XAU",
-      "price": 3628.7,
-      "change": -9,
-      "changePercent": -0.25,
+      "price": 3600.4,
+      "change": 0,
+      "changePercent": 0,
       "unit": "$/oz"
     },
     {
       "name": "Platinum",
       "symbol": "XPT",
-      "price": 1295.1,
-      "change": -3.5,
-      "changePercent": -0.27,
+      "price": 1289.1,
+      "change": -4.2,
+      "changePercent": -0.32,
       "unit": "$/oz"
     },
     {
       "name": "Palladium",
       "symbol": "XPD",
-      "price": 875.8,
+      "price": 882.8,
       "change": 0,
       "changePercent": 0,
       "unit": "$/oz"
@@ -91,9 +91,9 @@
     {
       "name": "Brent Crude",
       "symbol": "BRN",
-      "price": 91.81,
-      "change": 1.37,
-      "changePercent": 1.51,
+      "price": 94.76,
+      "change": 4.32,
+      "changePercent": 4.78,
       "unit": "$/bbl"
     }
   ],
@@ -257,7 +257,7 @@
       },
       {
         "date": "2026-12",
-        "value": 3628.7
+        "value": 3600.4
       }
     ],
     "platinum": [
@@ -311,7 +311,7 @@
       },
       {
         "date": "2026-12",
-        "value": 1295.1
+        "value": 1289.1
       }
     ]
   }
