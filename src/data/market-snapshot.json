@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:00:30.576Z",
+  "updatedAt": "2026-12-16T22:41:26.093Z",
   "source": "open.er-api.com + Yahoo Finance",
   "indices": [
     {
@@ -21,25 +21,25 @@
     {
       "name": "S&P 500",
       "symbol": "SPX",
-      "value": 6913.56,
-      "change": 20.1,
-      "changePercent": 0.29,
+      "value": 6974.08,
+      "change": 80.62,
+      "changePercent": 1.17,
       "currency": "USD"
     },
     {
       "name": "NASDAQ",
       "symbol": "IXIC",
-      "value": 23203.3,
-      "change": 96.875,
-      "changePercent": 0.42,
+      "value": 23448.5,
+      "change": 342.072,
+      "changePercent": 1.48,
       "currency": "USD"
     },
     {
       "name": "FTSE 100",
       "symbol": "UKX",
-      "value": 10508.09,
-      "change": -96.77,
-      "changePercent": -0.91,
+      "value": 10496.61,
+      "change": -108.25,
+      "changePercent": -1.02,
       "currency": "GBP"
     }
   ],
@@ -67,33 +67,33 @@
     {
       "name": "Gold",
       "symbol": "XAU",
-      "price": 3648.2,
-      "change": -89.9,
-      "changePercent": -2.4,
+      "price": 3676.5,
+      "change": -61.6,
+      "changePercent": -1.65,
       "unit": "$/oz"
     },
     {
       "name": "Platinum",
       "symbol": "XPT",
-      "price": 1265.1,
-      "change": -40,
-      "changePercent": -3.06,
+      "price": 1278.7,
+      "change": -26.4,
+      "changePercent": -2.02,
       "unit": "$/oz"
     },
     {
       "name": "Palladium",
       "symbol": "XPD",
-      "price": 864.5,
-      "change": -32.8,
-      "changePercent": -3.66,
+      "price": 878,
+      "change": -19.3,
+      "changePercent": -2.15,
       "unit": "$/oz"
     },
     {
       "name": "Brent Crude",
       "symbol": "BRN",
-      "price": 85.58,
-      "change": 2.41,
-      "changePercent": 2.9,
+      "price": 86.5,
+      "change": 3.33,
+      "changePercent": 4,
       "unit": "$/bbl"
     }
   ],
@@ -257,7 +257,7 @@
       },
       {
         "date": "2026-12",
-        "value": 3648.2
+        "value": 3676.5
       }
     ],
     "platinum": [
@@ -311,7 +311,7 @@
       },
       {
         "date": "2026-12",
-        "value": 1265.1
+        "value": 1278.7
       }
     ]
   }
